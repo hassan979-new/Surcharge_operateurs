@@ -101,13 +101,13 @@ Fonction main()
 
 
 ###  Surcharge de l’opérateur + :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/9957bee1-2bb9-4eef-9e46-25c7eddf9075" />
 ###  Surcharge des opérateurs == et != : 
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/f2c8296a-e3d4-4e5d-b0cb-78fef198aa36" />
 ###  Surcharge de l’opérateur [] :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/cdf80fbd-6205-45f6-8e42-c82ee350ed5c" />
 ### Surcharge de l’opérateur << :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/b63ae1b5-28eb-45dc-8973-0465bbf8494e" />
 ## 💡 Concepts Practiced
 
 - Surcharge d’opérateurs (+, [], ==, !=, <<)
